@@ -40,7 +40,7 @@ We have a few screens or displays for which we need the ui to look great in.
 
 The following image introduces the main elements of the app:
 
-![laptop-with-notes](https://www.dropbox.com/s/nhckwlkloq0px6g/Laptop-with-notes.pdf?raw=1)
+![laptop-with-notes](https://www.dropbox.com/s/glve9vsaf0w6ldp/Laptop.png?raw=1)
 
 This image shows the same as above, but without the notes:
 
