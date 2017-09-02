@@ -6,7 +6,7 @@ Comments are welcome.
 
 ## Design goals
 
-Here is a first proposal for the new webui overall layout. It focuses on the organisation of information, navigation and placement of main ui elements. The following figures are extracted from Omnigraffle. The [original file](https://www.dropbox.com/sh/rdpuc2f0wmj1r18/AAC78tM5t9Y5evesekp6Ljhga?dl=0) includes a number of layers, isolating for example menus and notes, to simulate interactions with the app.
+Here is a first proposal for the new webui overall layout. It focuses on the organisation of information, navigation and placement of main ui elements. The following figures are extracted from Omnigraffle. The [original file](https://www.dropbox.com/sh/rdpuc2f0wmj1r18/AAC78tM5t9Y5evesekp6Ljhga?raw=1) includes a number of layers, isolating for example menus and notes, to simulate interactions with the app.
 
 The choice of using a black and white theme is to avoid distraction of colouring, such that we can focus on the
 ergonomics rather than look and feel.
@@ -40,28 +40,28 @@ We have a few screens or displays for which we need the ui to look great in.
 
 The following image introduces the main elements of the app:
 
-![laptop-with-notes](https://www.dropbox.com/s/nhckwlkloq0px6g/Laptop-with-notes.pdf?dl=0)
+![laptop-with-notes](https://www.dropbox.com/s/nhckwlkloq0px6g/Laptop-with-notes.pdf?raw=1)
 
 This image shows the same as above, but without the notes:
 
-![Laptop](https://www.dropbox.com/s/3oofb7dissvozdd/Laptop.pdf?dl=0)
+![Laptop](https://www.dropbox.com/s/3oofb7dissvozdd/Laptop.pdf?raw=1)
 
 ### Tablette
 
 The following image shows the app layout for a tablette:
 
-![Tablette](https://www.dropbox.com/s/jok3q37bktx2w44/Tablette.pdf?dl=0)
+![Tablette](https://www.dropbox.com/s/jok3q37bktx2w44/Tablette.pdf?raw=1)
 
 And this one with the menu shown, appearing from the left with a transition (~0.5 sec):
 
-![Tablette with menu](https://www.dropbox.com/s/6eh7rx3fut6pbxi/Tablette-with-menu.pdf?dl=0)
+![Tablette with menu](https://www.dropbox.com/s/6eh7rx3fut6pbxi/Tablette-with-menu.pdf?raw=1)
 
 ### Phone
 
 The following image shows the app layout for a phone:
 
-![Phone](https://www.dropbox.com/s/yik54lqpt8g9xds/iPhone.pdf?dl=0)
+![Phone](https://www.dropbox.com/s/yik54lqpt8g9xds/iPhone.pdf?raw=1)
 
 And this one with the menu shown, appearing from the left with a transition (~0.5 sec):
 
-![Phone with menu](https://www.dropbox.com/s/4tt1w56djx02two/iPhone-with-menu.pdf?dl=0)
+![Phone with menu](https://www.dropbox.com/s/4tt1w56djx02two/iPhone-with-menu.pdf?raw=1)
