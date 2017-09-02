@@ -54,7 +54,7 @@ The following image shows the app layout for a tablette:
 
 And this one with the menu shown, appearing from the left with a transition (~0.5 sec):
 
-![Tablette with menu](https://www.dropbox.com/s/6eh7rx3fut6pbxi/Tablette-with-menu.pdf?raw=1)
+![Tablette with menu](https://www.dropbox.com/s/7uz9lescbi5dn2j/Tablette-with-menu.png?raw=1)
 
 ### Phone
 
