@@ -1,4 +1,5 @@
 Welcome to the SlipStreamWebUI wiki!
 
-Here are the current ongoing discussions:
-- None
+Find here pages related to the SlipStream web UI.
+
+[Design Guidelines](design_guidelines)
