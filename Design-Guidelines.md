@@ -4,7 +4,7 @@ It is important that the UI is consistent and systematic in the way information 
 
 ## Widgets and Pages Guidelines
 
-* [Table](design_guidelines_table)
+* [Table](design-guidelines-table)
 * [Page with Table](design_guidelines_page_with_table)
 * [Page with Cards](design_guidelines_page_with_cards)
 * [Modal dialogue](design_guidelines_modal)
