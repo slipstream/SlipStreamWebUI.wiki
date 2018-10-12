@@ -8,6 +8,7 @@ It is important that the UI is consistent and systematic in the way information 
 * [Page with Table](design-guidelines-page-with-table)
 * [Page with Cards](design-guidelines-page-with-cards)
 * [Modal dialogue](design-guidelines-modal)
+* [Parameters](design-guidelines-param)
 
 ## General remarks
 
