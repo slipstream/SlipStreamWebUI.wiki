@@ -7,7 +7,7 @@ It is important that the UI is consistent and systematic in the way information 
 * [Table](design_guidelines_table)
 * [Page with Table](design_guidelines_page_with_table)
 * [Page with Cards](design_guidelines_page_with_cards)
-* [Modal dialogues](design_guidelines_modal)
+* [Modal dialogue](design_guidelines_modal)
 
 ## General remarks
 
