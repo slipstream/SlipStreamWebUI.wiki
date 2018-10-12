@@ -14,4 +14,4 @@ It is important that the UI is consistent and systematic in the way information 
 
 Page should by default be filled on load. If this is not the appropriate behaviour (e.g. no reasonable default exist), then the page should clearly indicate that no data was loaded and the user is expected to provide information.
 
-Note that the CIMI page is a special case, which does not follow these guidelines. The CIMI page is designed to follow the SlipStream API, inspired by CIMI, and therefore follows it as closely as possible.
+Note that the CIMI page is a special case, which does not follow these guidelines. The CIMI page is designed to follow the SlipStream API, inspired by CIMI, and therefore exposes the underlying API as closely as possible, with minimum beautification.
